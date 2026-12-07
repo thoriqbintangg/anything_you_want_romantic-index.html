@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160f24">
+  <title>For You — Anything You Want</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="stars"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+  <canvas class="sparkle-canvas" id="sparkleCanvas" aria-hidden="true"></canvas>
+
+  <nav class="nav">
+    <a class="logo" href="#">♡ <span>a little something</span></a>
+    <span class="nav-note">MADE JUST FOR YOU</span>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <p class="eyebrow"><span></span> A SMALL CORNER OF THE UNIVERSE</p>
+
+      <h1>For the one who<br><em>makes life softer.</em></h1>
+
+      <p class="subtitle">
+        There are a thousand things I could say,<br>
+        but maybe this little page says them better.
+      </p>
+
+      <button class="discover" id="discoverBtn">
+        Open your little surprise <span>↓</span>
+      </button>
+
+      <div class="scroll-hint">SCROLL A LITTLE</div>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="section-kicker">01 — A LITTLE NOTE</div>
+
+      <article class="letter">
+        <div class="letter-top">
+          <span>just for you</span>
+          <span>✧</span>
+        </div>
+
+        <h2>For you,</h2>
+
+        <p>
+          Maybe you don't realize it, but your presence can turn
+          an ordinary day into something worth remembering.
+        </p>
+
+        <p>
+          This is just a small reminder that you deserve the
+          kind of happiness that feels calm, genuine, and endless.
+          Keep being you. The world is a little brighter that way.
+        </p>
+
+        <p class="sign">With a little warmth, <span>♡</span></p>
+
+        <div class="letter-stamp">FOR<br>YOU</div>
+      </article>
+    </section>
+
+    <section class="memory-section">
+      <div class="section-kicker">02 — THE LITTLE THINGS</div>
+
+      <h2 class="section-title">
+        Some things are <em>simply lovely.</em>
+      </h2>
+
+      <div class="memory-grid">
+
+        <div class="memory-card card-one">
+          <div class="card-symbol">☾</div>
+          <h3>Quiet moments</h3>
+          <p>Even silence feels special with the right person.</p>
+        </div>
+
+        <div class="memory-card card-two">
+          <div class="card-symbol">✧</div>
+          <h3>Little details</h3>
+          <p>It's the smallest things that stay in our hearts.</p>
+        </div>
+
+        <div class="memory-card card-three">
+          <div class="card-symbol">♡</div>
+          <h3>Warm feelings</h3>
+          <p>A gentle reminder that good things still exist.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MUSIC PLAYER -->
+    <section class="music-section">
+
+      <div class="section-kicker">03 — PRESS PLAY</div>
+
+      <div class="music-card">
+
+        <div class="album-art">
+          <div class="moon"></div>
+          <div class="art-star s1">✦</div>
+          <div class="art-star s2">✧</div>
+          <div class="art-text">A SONG<br>FOR YOU</div>
+        </div>
+
+        <div class="music-info">
+
+          <p class="track-label">A LITTLE SOUNDTRACK</p>
+
+          <h2>Anything You Want</h2>
+
+          <p class="artist">Reality Club</p>
+
+          <p class="music-desc">
+            Put on the song, take a breath,
+            and enjoy this little moment.
+          </p>
+
+          <audio id="song" preload="metadata">
+            <source src="anything.MP3" type="audio/mpeg">
+          </audio>
+
+          <div class="audio-controls">
+            <button id="play" type="button" aria-label="Putar lagu" aria-pressed="false">▶</button>
+            <div class="audio-track" id="audioTrack" role="slider"
+              aria-label="Posisi lagu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+              tabindex="0">
+              <div id="audioProgress"></div>
+            </div>
+            <span id="audioTime">0:00 / 0:00</span>
+          </div>
+
+          <p class="audio-note" id="audioNote">
+            Your little soundtrack is ready. Press play ♡
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="ending">
+
+      <div class="tiny-heart">♡</div>
+
+      <p class="ending-kicker">ONE LAST THING</p>
+
+      <h2>
+        Whatever happens,<br>
+        <em>keep shining.</em>
+      </h2>
+
+      <p class="ending-text">
+        You are someone worth celebrating.<br>
+        Today, tomorrow, and all the days after.
+      </p>
+
+      <button class="secret-button" id="secretButton" type="button" aria-expanded="false">
+        Ada satu hal lagi <span>♡</span>
+      </button>
+      <p class="secret-message" id="secretMessage" role="status">
+        Aku bersyukur pernah bertemu denganmu. Semoga kamu selalu merasa dicintai.
+      </p>
+
+      <div class="end-line"></div>
+
+      <p class="end-signature">
+        made by a friend <span>♥</span>
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © A LITTLE PAGE MADE WITH CARE · <span>FOR YOU</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
