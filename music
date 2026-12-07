@@ -1,0 +1,2 @@
+song.src = "Music/anything.mp3";
+song.load();
